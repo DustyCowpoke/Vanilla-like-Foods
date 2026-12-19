@@ -21,7 +21,7 @@ public class VanillaLikeFoods implements ModInitializer {
 		// However, some things (like resources) may still be uninitialized.
 		// Proceed with mild caution.
 
-		LOGGER.info("Hello Fabric world!");
+		LOGGER.info("Hello Fabric world! Initailising Vanilla-like Food");
 	}
 
 	public static Identifier id(String path) {

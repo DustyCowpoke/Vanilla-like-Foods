@@ -3,9 +3,9 @@
 	"id": "vanilla-like-foods",
 	"version": "${version}",
 	"name": "Vanilla-like Foods",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "Add some simple foods",
 	"authors": [
-		"Me!"
+		"DustyCowpoke"
 	],
 	"contact": {
 		"homepage": "https://fabricmc.net/",
