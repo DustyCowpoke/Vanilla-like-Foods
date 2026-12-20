@@ -24,6 +24,14 @@ public final class ModItems {
 
     ));
 
+    public static final Item APPLE_PIE = register("apple_pie", Item::new, new Item.Properties().food(
+            new FoodProperties.Builder()
+                    .nutrition(7)
+                    .saturationModifier(4.0f)
+                    .build()
+
+    ));
+
 
     public static <MyItem extends Item> MyItem register(String name, Function<Item.Properties, MyItem> itemFactory, Item.Properties settings) {
 
@@ -42,7 +50,11 @@ public final class ModItems {
 //    }
 
     public static void init() {
+
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.FOOD_AND_DRINKS)
                 .register(output -> output.insertAfter(Items.PUMPKIN_PIE, SWEET_BERRY_PIE));
+
+        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.FOOD_AND_DRINKS)
+                .register(output -> output.insertAfter(Items.PUMPKIN_PIE, APPLE_PIE));
     }
 }
