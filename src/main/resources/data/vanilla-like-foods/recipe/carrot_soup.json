@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:bowl",
+    "minecraft:carrot",
+    "minecraft:carrot"
+  ],
+  "result": {
+    "count": 1,
+    "id": "vanilla-like-foods:carrot_soup"
+  }
+}

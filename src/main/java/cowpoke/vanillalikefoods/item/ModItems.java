@@ -37,10 +37,39 @@ public final class ModItems {
             new FoodProperties.Builder()
                     .nutrition(7)
                     .saturationModifier(4.0f)
-                    .alwaysEdible()
                     .build()
 
     ));
+
+    public static final Item CARROT_SOUP = register("carrot_soup", Item::new, new Item.Properties().food(
+            new FoodProperties.Builder()
+                    .nutrition(6)
+                    .saturationModifier(7.2f)
+                    .build()
+
+    )
+            .component(DataComponents.MAX_STACK_SIZE,1)
+            .usingConvertsTo(Items.BOWL));
+
+    public static final Item PUMPKIN_SOUP = register("pumpkin_soup", Item::new, new Item.Properties().food(
+            new FoodProperties.Builder()
+                    .nutrition(6)
+                    .saturationModifier(7.2f)
+                    .build()
+
+    )
+            .component(DataComponents.MAX_STACK_SIZE,1)
+            .usingConvertsTo(Items.BOWL));
+
+    public static final Item KELP_SOUP = register("kelp_soup", Item::new, new Item.Properties().food(
+            new FoodProperties.Builder()
+                    .nutrition(6)
+                    .saturationModifier(7.2f)
+                    .build()
+
+    )
+            .component(DataComponents.MAX_STACK_SIZE,1)
+            .usingConvertsTo(Items.BOWL));
 
 //    public static final Consumable CHOC_MILK_CONSUMABLE= Consumables.defaultFood()
 //            .consumeSeconds(3)
@@ -115,5 +144,15 @@ public final class ModItems {
 
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.FOOD_AND_DRINKS)
                 .register(output -> output.insertAfter(Items.MILK_BUCKET, CHOCOLATE_MILK));
+
+        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.FOOD_AND_DRINKS)
+                .register(output -> output.insertAfter(Items.BEETROOT_SOUP, KELP_SOUP));
+
+        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.FOOD_AND_DRINKS)
+                .register(output -> output.insertAfter(Items.BEETROOT_SOUP, PUMPKIN_SOUP));
+
+        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.FOOD_AND_DRINKS)
+                .register(output -> output.insertAfter(Items.BEETROOT_SOUP, CARROT_SOUP));
+
     }
 }
