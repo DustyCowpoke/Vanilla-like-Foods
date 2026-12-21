@@ -11,7 +11,7 @@
 		"homepage": "https://modrinth.com/mod/vanilla-like-foods-dustycowpoke",
 		"sources": "https://github.com/DustyCowpoke/Vanilla-like-Foods"
 	},
-	"license": "CC0-1.0",
+	"license": "MIT",
 	"icon": "assets/vanilla-like-foods/icon.png",
 	"environment": "*",
 	"entrypoints": {
@@ -31,7 +31,7 @@
 	],
 	"depends": {
 		"fabricloader": ">=0.20.1",
-		"minecraft": "~26.4.1",
+		"minecraft": "~26.4",
 		"java": ">=25",
 		"fabric-api": "*"
 	}
