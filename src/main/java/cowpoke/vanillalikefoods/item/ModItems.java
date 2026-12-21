@@ -23,8 +23,6 @@ import net.minecraft.world.item.consume_effects.ApplyStatusEffectsConsumeEffect;
 
 public final class ModItems {
 
-//    public static final Item SWEET_BERRY_PIE = register("sweet_berry_pie");
-
     public static final Item SWEET_BERRY_PIE = register("sweet_berry_pie", Item::new, new Item.Properties().food(
             new FoodProperties.Builder()
                     .nutrition(7)
@@ -71,17 +69,7 @@ public final class ModItems {
             .component(DataComponents.MAX_STACK_SIZE,1)
             .usingConvertsTo(Items.BOWL));
 
-//    public static final Consumable CHOC_MILK_CONSUMABLE= Consumables.defaultFood()
-//            .consumeSeconds(3)
-//            .onConsume(new ApplyStatusEffectsConsumeEffect(new MobEffectInstance(MobEffects.SPEED, 20, 0), 1.0f))
-//            .build();
-//
-//    public static final FoodProperties CHOC_MILK_PROPERTIES = new FoodProperties.Builder()
-//            .nutrition(6)
-//            .saturationModifier(3.0f)
-//            .alwaysEdible()
-//            .build();
-
+    //todo make chocolate milk clear status effects
     public static final Item CHOCOLATE_MILK = register("chocolate_milk", Item::new, new Item.Properties().food(
             new FoodProperties.Builder()
                     .nutrition(6)
@@ -89,10 +77,6 @@ public final class ModItems {
                     .alwaysEdible()
                     .build(),
 
-//            Consumables.defaultFood()
-//                    .consumeSeconds(3)
-//                    .onConsume(new ApplyStatusEffectsConsumeEffect(new MobEffectInstance(MobEffects.SPEED, 20, 0), 1.0f))
-//                    .build()
             new Consumable(
                     1,
                     ItemUseAnimation.DRINK,
@@ -104,20 +88,7 @@ public final class ModItems {
     );
 
 
-
-//    public static final Item CHOCOLATE_MILK = register("chocolate_milk", Item::new, new Item.Properties().food(
-//            new FoodProperties.Builder()
-//                    .nutrition(6)
-//                    .saturationModifier(3.0f)
-//                    .build(),
-//
-//            new Consumable(1, ItemUseAnimation.DRINK, Optional.of(SoundEvents.GENERIC_DRINK), false, List.of())
-//            ).component(
-//            DataComponents.MAX_STACK_SIZE,1
-//
-//    ));
-
-
+    //register method for adding items
     public static <MyItem extends Item> MyItem register(String name, Function<Item.Properties, MyItem> itemFactory, Item.Properties settings) {
 
         ResourceKey<Item> itemKey = ResourceKey.create(Registries.ITEM, VanillaLikeFoods.id(name));
@@ -127,14 +98,9 @@ public final class ModItems {
         return item;
     }
 
-    //old register method which only works for items
-//    private static Item register(String name) {
-//        ResourceKey<Item> key = ResourceKey.create(Registries.ITEM, VanillaLikeFoods.id(name));
-//        Item item = new Item(new Item.Properties().setId(key));
-//        return Registry.register(BuiltInRegistries.ITEM, key, item);
-//    }
-
     public static void init() {
+
+        //add items to creative menu
 
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.FOOD_AND_DRINKS)
                 .register(output -> output.insertAfter(Items.PUMPKIN_PIE, SWEET_BERRY_PIE));
