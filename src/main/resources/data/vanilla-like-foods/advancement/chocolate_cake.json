@@ -1,0 +1,30 @@
+{
+  "parent": "minecraft:recipes/root",
+  "rewards": {
+    "recipes": [
+      "vanilla-like-foods:chocolate_cake"
+    ]
+  },
+  "criteria": {
+    "has_chocolate_milk": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{
+          "items": "vanilla-like-foods:chocolate_milk"
+        }]
+      }
+    },
+    "has_chocolate_cake": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipes": "vanilla-like-foods:chocolate_cake"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_chocolate_milk",
+      "has_chocolate_cake"
+    ]
+  ]
+}

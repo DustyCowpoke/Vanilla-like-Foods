@@ -100,7 +100,7 @@ public final class ModItems {
                     false,
                     List.of(new ApplyStatusEffectsConsumeEffect(new MobEffectInstance(MobEffects.SPEED, 20*10, 0), 1.0f)))
             ).component(
-            DataComponents.MAX_STACK_SIZE,1).usingConvertsTo(Items.BUCKET)
+            DataComponents.MAX_STACK_SIZE,1).usingConvertsTo(Items.BUCKET).craftRemainder(Items.BUCKET)
     );
 
 

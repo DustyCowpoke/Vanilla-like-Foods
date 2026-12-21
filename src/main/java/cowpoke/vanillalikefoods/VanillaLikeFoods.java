@@ -23,6 +23,7 @@ public class VanillaLikeFoods implements ModInitializer {
 		// However, some things (like resources) may still be uninitialized.
 		// Proceed with mild caution.
 
+		//initialise mod items and mod blocks
 		ModItems.init();
 		ModBlocks.init();
 

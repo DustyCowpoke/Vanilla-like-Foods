@@ -5,6 +5,7 @@ import java.util.function.Function;
 import cowpoke.vanillalikefoods.VanillaLikeFoods;
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.minecraft.core.Registry;
+import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
@@ -20,11 +21,12 @@ import net.minecraft.world.level.material.MapColor;
 
 public final class ModBlocks {
 
-    public static final CakeBlock CHOCOLATE_CAKE = (CakeBlock) register("chocolate_cake", CakeBlock::new,
+    public static final CakeBlock CHOCOLATE_CAKE = register("chocolate_cake", CakeBlock::new,
             BlockBehaviour.Properties.of()
                     .mapColor(MapColor.COLOR_BROWN)
                     .strength(0.5f, 0.5f)
-                    .sound(BlockSoundSets.WOOL)
+                    .sound(BlockSoundSets.WOOL),
+            1
     );
 
 //    private static Block register1(String name, Function<BlockBehaviour.Properties, Block> factory, BlockBehaviour.Properties properties) {
@@ -39,14 +41,14 @@ public final class ModBlocks {
 //    }
 
     public static <MyBlock extends Block> MyBlock register(String name, Function<BlockBehaviour.Properties, MyBlock> factory,
-                                                            BlockBehaviour.Properties settings) {
+                                                            BlockBehaviour.Properties settings, int stackSize) {
 
         ResourceKey<Block> blockKey = ResourceKey.create(Registries.BLOCK, VanillaLikeFoods.id(name));
         MyBlock block = factory.apply(settings.setId(blockKey));
         Registry.register(BuiltInRegistries.BLOCK, blockKey, block);
 
         var itemKey = ResourceKey.create(Registries.ITEM, VanillaLikeFoods.id(name));
-        var props = new Item.Properties().setId(itemKey).useBlockDescriptionPrefix();
+        var props = new Item.Properties().setId(itemKey).useBlockDescriptionPrefix().component(DataComponents.MAX_STACK_SIZE, stackSize);
         Registry.register(BuiltInRegistries.ITEM, itemKey, new BlockItem(block, props));
 
         return block;

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "MMM",
+    "SES",
+    "WWW"
+  ],
+  "key": {
+    "M": "vanilla-like-foods:chocolate_milk",
+    "S": "minecraft:sugar",
+    "E": "#minecraft:eggs",
+    "W": "minecraft:wheat"
+  },
+  "result": {
+    "count": 1,
+    "id": "vanilla-like-foods:chocolate_cake"
+  }
+}
