@@ -8,8 +8,8 @@
 		"DustyCowpoke"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"homepage": "https://modrinth.com/mod/vanilla-like-foods-dustycowpoke",
+		"sources": "https://github.com/DustyCowpoke/Vanilla-like-Foods"
 	},
 	"license": "CC0-1.0",
 	"icon": "assets/vanilla-like-foods/icon.png",
