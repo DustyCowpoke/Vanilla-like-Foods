@@ -1,0 +1,39 @@
+{
+  "parent": "minecraft:recipes/root",
+  "rewards": {
+    "recipes": [
+      "vanilla-like-foods:carrot_soup"
+    ]
+  },
+  "criteria": {
+    "has_carrot": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{
+          "items": "minecraft:carrot"
+        }]
+      }
+    },
+    "has_bowl": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{
+          "items": "minecraft:bowl"
+        }]
+      }
+    },
+    "has_carrot_soup": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipes": "vanilla-like-foods:carrot_soup"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_carrot",
+      "has_bowl",
+      "has_carrot_soup"
+    ]
+  ]
+}

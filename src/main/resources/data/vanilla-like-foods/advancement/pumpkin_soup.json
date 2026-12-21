@@ -1,0 +1,39 @@
+{
+  "parent": "minecraft:recipes/root",
+  "rewards": {
+    "recipes": [
+      "vanilla-like-foods:pumpkin_soup"
+    ]
+  },
+  "criteria": {
+    "has_pumpkin": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{
+          "items": "minecraft:pumpkin"
+        }]
+      }
+    },
+    "has_bowl": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{
+          "items": "minecraft:bowl"
+        }]
+      }
+    },
+    "has_pumpkin_soup": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipes": "vanilla-like-foods:pumpkin_soup"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_pumpkin",
+      "has_bowl",
+      "has_pumpkin_soup"
+    ]
+  ]
+}

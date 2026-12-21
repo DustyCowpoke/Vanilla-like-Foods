@@ -1,0 +1,39 @@
+{
+  "parent": "minecraft:recipes/root",
+  "rewards": {
+    "recipes": [
+      "vanilla-like-foods:chocolate_milk"
+    ]
+  },
+  "criteria": {
+    "has_cocoa_beans": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{
+          "items": "minecraft:cocoa_beans"
+        }]
+      }
+    },
+    "has_milk_bucket": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{
+          "items": "minecraft:milk_bucket"
+        }]
+      }
+    },
+    "has_chocolate_milk": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipes": "vanilla-like-foods:chocolate_milk"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_cocoa_beans",
+      "has_milk_bucket",
+      "has_chocolate_milk"
+    ]
+  ]
+}

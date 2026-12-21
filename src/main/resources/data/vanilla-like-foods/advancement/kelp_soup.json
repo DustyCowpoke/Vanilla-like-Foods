@@ -1,0 +1,39 @@
+{
+  "parent": "minecraft:recipes/root",
+  "rewards": {
+    "recipes": [
+      "vanilla-like-foods:kelp_soup"
+    ]
+  },
+  "criteria": {
+    "has_dried_kelp": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{
+          "items": "minecraft:dried_kelp"
+        }]
+      }
+    },
+    "has_bowl": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{
+          "items": "minecraft:bowl"
+        }]
+      }
+    },
+    "has_kelp_soup": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipes": "vanilla-like-foods:kelp_soup"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_dried_kelp",
+      "has_bowl",
+      "has_kelp_soup"
+    ]
+  ]
+}
